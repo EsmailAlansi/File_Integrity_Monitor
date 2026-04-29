@@ -1,0 +1,44 @@
+# ============================
+# Python
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ============================
+# Virtual Environments
+# ============================
+venv/
+.venv/
+env/
+ENV/
+
+# ============================
+# IDE / Editor
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================
+# Generated Output (keep dirs, ignore contents)
+# ============================
+Baselines/*.json
+Reports/*.json
+Reports/*.txt
+
+# ============================
+# OS Files
+# ============================
+*.log
+*.tmp

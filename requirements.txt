@@ -1,0 +1,7 @@
+# File Integrity Monitor — Python Dependencies
+# ==============================================
+# This project uses only Python standard library modules.
+# No external packages are required.
+#
+# If you extend this project, add dependencies below:
+# example-package==1.0.0
